@@ -1,5 +1,11 @@
+import Hero from "../components/hero/Hero";
+
 const LeaderBoard = () => {
-  return <></>;
+  return (
+    <>
+      <Hero />
+    </>
+  );
 };
 
 export default LeaderBoard;

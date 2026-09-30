@@ -1,0 +1,16 @@
+.status {
+    background-color: rgb(1, 255, 1);
+    animation: status-animation 1s 0s infinite alternate;
+    padding: 3.5px;
+    border-radius: 50%;
+}
+
+@keyframes status-animation {
+    0% {
+        background-color: rgb(1, 255, 1);
+    }
+
+    100% {
+        background-color: rgb(1, 198, 1);
+    }
+}

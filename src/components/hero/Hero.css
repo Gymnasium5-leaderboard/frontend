@@ -1,0 +1,71 @@
+.hero {
+    background: linear-gradient(135deg, rgb(26, 109, 255) 0%, rgb(37, 99, 235) 50%, rgb(29, 78, 216) 100%);
+    box-shadow: 0px 0px 50px 1px rgba(26, 110, 255, 0.718);
+    border-radius: 32px;
+    padding: 60px 33px;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.hero__left {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.hero__left-title {
+    color: #ffffff;
+    font-size: 50px;
+    font-weight: 900;
+}
+
+.hero__year {
+    display: inline-flex;
+    /* Элемент ведет себя как строчный, но внутри работает flex */
+    align-items: center;
+    /* Центрирует зеленую полоску и текст по вертикали */
+    width: max-content;
+    gap: 9px;
+    color: #ffffff;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 7px 13px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 30px;
+}
+
+.hero__info {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    color: #ffffffa4;
+    font-weight: 500;
+}
+
+.hero__right {
+    display: flex;
+    gap: 15px;
+}
+
+.hero__right-wrapper {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px;
+}
+
+.hero__right-data {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.hero__right-description {
+    color: #ffffffb5;
+    font-size: 15px;
+}
