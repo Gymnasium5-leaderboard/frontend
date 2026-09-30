@@ -1,0 +1,27 @@
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-list__item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.contact-list__item-icon {
+  width: 16px;
+  height: 16px;
+  color: rgb(26, 109, 255);
+}
+
+.contact-list__text {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-list__text-description {
+    color: rgb(156, 163, 175);
+    font-size: 13px;
+}

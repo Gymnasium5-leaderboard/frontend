@@ -1,0 +1,36 @@
+.footer {
+  box-shadow: 0px 0px 50px 22px rgba(34, 60, 80, 0.3);
+  background-color: #f3f4f6;
+  background-image:
+    radial-gradient(
+      at 0% 0%,
+      hsla(253, 16%, 7%, 0) 0,
+      hsla(210, 100%, 96%, 1) 100%
+    ),
+    radial-gradient(
+      at 50% 0%,
+      hsla(225, 39%, 30%, 0) 0,
+      hsla(253, 100%, 97%, 1) 100%
+    ),
+    radial-gradient(
+      at 100% 0%,
+      hsla(339, 49%, 30%, 0) 0,
+      hsla(339, 100%, 97%, 1) 100%
+    );
+  background-attachment: fixed;
+  border-radius: 16px;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer__left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer__left-info {
+  color: rgb(107, 114, 128);
+  max-width: 304px;
+}
