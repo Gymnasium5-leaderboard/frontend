@@ -1,0 +1,36 @@
+.student-item-admin {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.student-item-admin__left {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.student-item-admin__info {
+  display: flex;
+  flex-direction: column;
+}
+
+.student-item-admin__info-class {
+  letter-spacing: 0.9px;
+}
+
+.student-item-admin__info-teacher {
+  font-size: 15px;
+  color: rgb(148, 163, 184);
+}
+
+.student-item-admin__right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.student-item-admin__right-description {
+  color: rgb(148, 163, 184);
+  font-size: 13px;
+}

@@ -1,0 +1,49 @@
+.error-modal {
+  padding: 5px;
+  border-radius: 8px;
+  background-color: rgba(255, 0, 0, 0.2);
+  display: inline-flex;
+  align-items: center;
+  position: absolute;
+  bottom: 7px;
+  right: 0;
+  gap: 9px;
+  border: 1px solid red;
+  z-index: 10;
+}
+
+.error-modal__icon {
+  width: 34px;
+  height: 34px;
+  padding: 5px;
+  background-color: red;
+  border-radius: 8px;
+}
+
+.error-modal__close {
+  background-color: transparent;
+  border: none;
+}
+
+.error-modal__close-icon {
+  width: 24px;
+  height: 24px;
+  color: #ff0000;
+}
+
+.error-modal__text {
+  color: #ff0000;
+  min-width: 150px;
+  position: relative;
+  padding-right: 9px;
+}
+
+.error-modal__text::before {
+  content: "";
+  width: 1px;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: red;
+}

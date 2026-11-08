@@ -1,0 +1,25 @@
+.custom-input {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.custom-input__field {
+  padding: 9px;
+  border-radius: 8px;
+  border: 2px solid #e2e8f0;
+  background-color: #f8fafc;
+  transition: border-color 0.3s linear;
+  outline: none;
+}
+
+.custom-input__field:focus-visible,
+.custom-input__field:hover,
+.custom-input__field:focus {
+  border-color: #5a9ff9;
+  background-color: #ffffff;
+}
+
+.custom-input__error {
+  color: red;
+}

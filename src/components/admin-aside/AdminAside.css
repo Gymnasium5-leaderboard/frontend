@@ -1,0 +1,96 @@
+.admin-aside {
+  grid-column: 1/2;
+  grid-row: span 2;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  background-color: #ffffff;
+  border-right: 1px solid rgba(163, 163, 163, 0.5);
+  padding: 20px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.admin-aside__list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex: 1;
+}
+
+.admin-aside__button {
+  border: none;
+  background-color: transparent;
+  padding: 8px;
+  display: flex;
+  gap: 9px;
+  width: 100%;
+  align-items: center;
+  border-radius: 8px;
+  transition: background-color 0.3s linear;
+}
+
+.admin-aside__button:focus-visible,
+.admin-aside__button:hover {
+  background-color: rgba(26, 110, 255, 0.1);
+
+  .admin-aside__button-description,
+  .admin-aside__button-icon {
+    color: rgb(26, 109, 255);
+  }
+}
+
+.admin-aside__button--active {
+  background-color: rgba(26, 110, 255, 0.1);
+
+  .admin-aside__button-description,
+  .admin-aside__button-icon {
+    color: rgb(26, 109, 255);
+  }
+}
+
+.admin-aside__button-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.admin-aside__button-description,
+.admin-aside__button-icon {
+  color: rgba(82, 82, 82, 0.9);
+  transition: color 0.3s linear;
+}
+
+.admin-aside__back {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-top: 27px;
+  border-top: 1px solid rgba(82, 82, 82, 0.3);
+}
+
+.admin-aside__back:focus-visible,
+.admin-aside__back:hover {
+  .admin-aside__back-icon {
+    transform: translateX(-9px);
+    color: rgb(26, 109, 255);
+  }
+
+  .admin-aside__back-description {
+    color: rgb(26, 109, 255);
+  }
+}
+
+.admin-aside__back-icon {
+  width: 24px;
+  height: 24px;
+  transition:
+    transform 0.3s linear,
+    color 0.3s linear;
+  transform: translateX(0);
+}
+
+.admin-aside__back-description {
+  color: rgba(82, 82, 82, 0.9);
+  transition: color 0.3s linear;
+}

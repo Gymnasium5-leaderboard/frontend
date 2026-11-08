@@ -1,0 +1,30 @@
+.custom-textarea {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.custom-textarea__label {
+  color: rgb(71, 85, 105);
+}
+
+.custom-textarea__field {
+  padding: 9px;
+  border-radius: 8px;
+  border: 3px solid #e2e8f0;
+  background-color: #f8fafc;
+  resize: none;
+  transition: border-color 0.3s linear;
+  outline: none;
+}
+
+.custom-textarea__field:focus-visible,
+.custom-textarea__field:hover,
+.custom-textarea__field:focus {
+  border-color: #5a9ff9;
+  background-color: #ffffff;
+}
+
+.custom-textarea__error {
+  color: red;
+}

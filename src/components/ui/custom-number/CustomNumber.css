@@ -1,0 +1,28 @@
+.custom-number {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.custom-number__label {
+  color: rgb(71, 85, 105);
+}
+
+.custom-number__field {
+  padding: 9px;
+  border-radius: 8px;
+  border: 2px solid #e2e8f0;
+  background-color: #f8fafc;
+  transition: border-color 0.3s linear;
+  outline: none;
+}
+
+.custom-number__field:focus-visible,
+.custom-number__field:hover,
+.custom-number__field:focus {
+  border-color: #5a9ff9;
+}
+
+.custom-number__error {
+  color: red;
+}

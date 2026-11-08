@@ -1,0 +1,11 @@
+<svg xmlns="http://w3.org" viewBox="0 0 100 100">
+    <!-- Белый круглый фон -->
+    <circle cx="50" cy="50" r="46" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="2" />
+
+    <!-- Красный крестик -->
+    <path d="M35 35 L65 65 M65 35 L35 65"
+        stroke="#D32F2F"
+        stroke-width="8"
+        stroke-linecap="round"
+        stroke-linejoin="round" />
+</svg>

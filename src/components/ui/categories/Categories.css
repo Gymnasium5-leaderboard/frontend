@@ -1,0 +1,8 @@
+.categories {
+  align-self: flex-start;
+}
+
+.categories__item-text {
+  color: rgb(82, 87, 96);
+  font-size: 13px;
+}

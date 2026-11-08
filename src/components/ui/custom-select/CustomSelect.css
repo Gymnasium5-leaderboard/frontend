@@ -1,0 +1,28 @@
+.custom-select {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.custom-select__label {
+  color: rgb(71, 85, 105);
+}
+
+.custom-select__field {
+  padding: 9px;
+  border-radius: 8px;
+  border: 3px solid #e2e8f0;
+  background-color: #f8fafc;
+  transition: border-color 0.3s linear;
+  outline: none;
+}
+
+.custom-select__field:focus-visible,
+.custom-select__field:hover,
+.custom-select__field:focus {
+  border-color: #5a9ff9;
+}
+
+.custom-select__error {
+  color: red;
+}

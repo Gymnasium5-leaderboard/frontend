@@ -1,0 +1,29 @@
+<svg viewBox="0 0 200 200"
+    xmlns="http://www.w3.org/2000/svg">
+
+    <g fill="none"
+        stroke="currentColor"
+        stroke-width="12"
+        stroke-linecap="round"
+        stroke-linejoin="round">
+
+        <!-- Шапка -->
+        <path d="M25 65 L100 25 L175 65 L100 105 Z" />
+
+        <!-- Нижняя часть шапки -->
+        <path
+            d="M42 75 V112
+             C42 135 68 150 100 150
+             C132 150 158 135 158 112
+             V75" />
+
+        <!-- Кисточка -->
+        <path d="M158 75 V125" />
+        <path
+            d="M158 125 C158 132 164 136 170 136
+             C176 136 181 132 181 125
+             C181 118 176 113 170 113
+             C164 113 158 118 158 125 Z" />
+
+    </g>
+</svg>

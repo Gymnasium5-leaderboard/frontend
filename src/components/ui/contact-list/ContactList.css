@@ -21,7 +21,16 @@
   flex-direction: column;
 }
 
+.contact-list__text-link {
+  transition: color 0.3s linear;
+}
+
+.contact-list__text-link:focus-visible,
+.contact-list__text-link:hover {
+  color: rgb(26, 109, 255);
+}
+
 .contact-list__text-description {
-    color: rgb(156, 163, 175);
-    font-size: 13px;
+  color: rgb(156, 163, 175);
+  font-size: 13px;
 }

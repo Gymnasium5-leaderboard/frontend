@@ -1,10 +1,24 @@
+import type { AcademicYear, Classes } from '../../types/ClassType'
+import type { LeaderBoardArray } from '../../types/LeaderboardType';
 import Status from '../ui/status/Status'
 import './Hero.css'
 
-const Hero = () => {
-    const year = '2026-2027'
-    const update = '24 сентября'
-    const score = 38650
+type HeroProps = {
+    classesLen: Classes | null;
+    points: LeaderBoardArray | null;
+    date: AcademicYear | null;
+}
+
+const Hero = ({ classesLen, points, date }: HeroProps) => {
+    const update = '1 сентября'
+
+    let scoreState = 0;
+
+    if (points) {
+        points.data.forEach((item) => {
+            scoreState = scoreState + item.score
+        })
+    }
 
     return (
         <section className="hero">
@@ -12,7 +26,7 @@ const Hero = () => {
                 <div className="hero__year">
                     <Status />
                     <span className="hero__year-date">
-                        {year}
+                        {date ? date.data.title : 'Не известен'}
                     </span>
                     <span className="hero__year-name">
                         Учебный год
@@ -33,11 +47,11 @@ const Hero = () => {
             </div>
             <div className="hero__right">
                 <div className="hero__right-wrapper">
-                    <span className="hero__right-data">{score.toLocaleString('ru-RU')}</span>
+                    <span className="hero__right-data">{points ? Number(scoreState).toLocaleString('ru-RU') : 0}</span>
                     <span className="hero__right-description">всего баллов</span>
                 </div>
                 <div className="hero__right-wrapper">
-                    <span className="hero__right-data">11</span>
+                    <span className="hero__right-data">{classesLen ? classesLen.data.length : 0}</span>
                     <span className="hero__right-description">классов</span>
                 </div>
             </div>

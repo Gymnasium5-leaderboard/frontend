@@ -1,0 +1,21 @@
+.admin-panel {
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  grid-template-rows: 105px 1fr;
+}
+
+.admin-panel__main {
+  grid-column: 2/3;
+  grid-row: 2/3;
+  padding: 30px 50px;
+}
+
+.admin-panel__main-title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+}
+
+.admin-panel__main-description {
+  color: rgb(100, 116, 139);
+  margin: 0 0 30px;
+}

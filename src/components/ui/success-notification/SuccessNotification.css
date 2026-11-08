@@ -1,0 +1,49 @@
+.success-notification {
+  padding: 5px;
+  border-radius: 8px;
+  background-color: rgb(18, 179, 0, 0.2);
+  display: inline-flex;
+  align-items: center;
+  position: absolute;
+  bottom: 7px;
+  right: 7px;
+  gap: 9px;
+  border: 1px solid rgb(18, 179, 0);
+  z-index: 10;
+}
+
+.success-notification__icon {
+  width: 34px;
+  height: 34px;
+  padding: 5px;
+  background-color: rgba(18, 179, 0);
+  border-radius: 8px;
+}
+
+.success-notification__close {
+  background-color: transparent;
+  border: none;
+}
+
+.success-notification__close-icon {
+  width: 24px;
+  height: 24px;
+  color: rgb(255, 255, 255);
+}
+
+.success-notification__text {
+  color: rgb(18, 179, 0);
+  min-width: 150px;
+  position: relative;
+  padding-right: 9px;
+}
+
+.success-notification__text::before {
+  content: "";
+  width: 1px;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: rgb(18, 179, 0, 0.5);
+}

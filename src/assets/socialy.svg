@@ -1,0 +1,39 @@
+<svg viewBox="0 0 200 200"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <g fill="none"
+     stroke="currentColor"
+     stroke-width="11"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <!-- Центральный человек -->
+    <circle cx="100" cy="62" r="23"/>
+
+    <path d="
+      M58 151
+      C58 123 76 105 100 105
+      C124 105 142 123 142 151
+      Z
+    "/>
+
+    <!-- Левый человек -->
+    <circle cx="47" cy="79" r="17"/>
+
+    <path d="
+      M20 139
+      C20 117 32 104 49 104
+      C57 104 64 107 69 112
+    "/>
+
+    <!-- Правый человек -->
+    <circle cx="153" cy="79" r="17"/>
+
+    <path d="
+      M180 139
+      C180 117 168 104 151 104
+      C143 104 136 107 131 112
+    "/>
+
+  </g>
+</svg>

@@ -1,4 +1,4 @@
-.support__button {
+.login__button {
   padding: 8px;
   background-color: transparent;
   color: #ffffff;
@@ -10,8 +10,8 @@
   transition: 0.3s linear background-color, 0.3s linear box-shadow;
 }
 
-.support__button:focus-visible,
-.support__button:hover {
+.login__button:focus-visible,
+.login__button:hover {
   box-shadow: 0px 0px 56px 25px rgba(0, 145, 255, 0.3);
   background-color: rgb(26, 109, 255);
 }

@@ -1,0 +1,40 @@
+.points {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  align-items: center;
+  justify-content: center;
+}
+
+.points--gold {
+  .points__number {
+    color: rgb(217, 119, 6);
+  }
+}
+
+.points--silver {
+  .points__number {
+    color: rgb(100, 116, 139);
+  }
+}
+
+.points--bronze {
+  .points__number {
+    color: rgb(180, 83, 9);
+  }
+}
+
+.points__number {
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.points__number--top-three {
+  font-size: 36px;
+}
+
+.points__description {
+  color: rgb(148, 163, 184);
+  font-size: 12px;
+  letter-spacing: 1.5px;
+}

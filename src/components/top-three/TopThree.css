@@ -1,0 +1,128 @@
+.top-three {
+  display: grid;
+  grid-template-columns: repeat(3, 320px);
+  justify-content: space-between;
+  margin: 0 0 80px;
+  @media (max-width: 1024px) {
+    grid-template-columns: repeat(3, 240px);
+    margin: 0 0 60px;
+  }
+}
+
+.top-three__card {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 9px;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid;
+  transition: 0.3s linear box-shadow;
+}
+
+.top-three__card--silver {
+  background-color: rgb(248, 250, 252);
+  border-color: rgb(203, 213, 225);
+  box-shadow: rgba(100, 116, 139, 0.14) 0px 6px 24px;
+  position: relative;
+}
+
+.top-three__card--silver:focus-visible,
+.top-three__card--silver:hover {
+  box-shadow: 0px 0px 50px 7px rgba(100, 116, 139, 0.438);
+}
+
+.top-three__card--silver::after {
+  content: "#2";
+  color: rgb(100, 116, 139);
+  position: absolute;
+  top: 103%;
+  left: 50%;
+}
+
+.top-three__card--gold {
+  background-color: rgb(255, 251, 235);
+  border-color: rgb(253, 230, 138);
+  box-shadow: rgba(217, 119, 6, 0.18) 0px 8px 32px;
+  transform: translateY(-20px);
+  position: relative;
+}
+
+.top-three__card--gold::after {
+  content: "#1";
+  color: rgb(217, 119, 6);
+  position: absolute;
+  top: 103%;
+  left: 50%;
+}
+
+.top-three__card--gold:focus-visible,
+.top-three__card--gold:hover {
+  box-shadow: 0px 0px 50px 7px rgba(217, 119, 6, 0.442);
+}
+
+.top-three__card--bronze {
+  background: rgb(255, 250, 245);
+  border-color: rgb(254, 215, 170);
+  box-shadow: rgba(180, 83, 9, 0.14) 0px 6px 24px;
+  transform: translateY(20px);
+  position: relative;
+}
+
+.top-three__card--bronze::after {
+  content: "#3";
+  color: rgb(180, 83, 9);
+  position: absolute;
+  top: 103%;
+  left: 50%;
+}
+
+.top-three__card--bronze:focus-visible,
+.top-three__card--bronze:hover {
+  box-shadow: 0px 0px 50px 7px rgba(180, 83, 9, 0.436);
+}
+
+.top-three__text {
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.top-three__card--silver .top-three__text {
+  color: rgb(100, 116, 139);
+}
+
+.top-three__card--gold .top-three__text {
+  color: rgb(217, 119, 6);
+}
+
+.top-three__card--bronze .top-three__text {
+  color: rgb(180, 83, 9);
+}
+
+.top-three__balls {
+  font-size: 26px;
+  font-weight: 700px;
+  color: grey;
+  line-height: 1em;
+}
+
+.top-three__card--silver .top-three__balls {
+  color: rgb(100, 116, 139);
+}
+
+.top-three__card--gold .top-three__balls {
+  color: rgb(217, 119, 6);
+}
+
+.top-three__card--bronze .top-three__balls {
+  color: rgb(180, 83, 9);
+}
+
+.top-three__description {
+  color: rgb(148, 163, 184);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 13px;
+}

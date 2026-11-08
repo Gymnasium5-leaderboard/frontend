@@ -1,0 +1,25 @@
+.separation {
+  color: rgb(148, 163, 184);
+  text-transform: uppercase;
+  font-size: 17px;
+  font-weight: 600;
+  display: block;
+  position: relative;
+  margin: 0 0 60px;
+  letter-spacing: 1px;
+  z-index: -1;
+
+  @media (max-width: 1024px) {
+   margin: 0 0 30px;
+  }
+}
+
+.separation::after {
+  content: "";
+  width: 82%;
+  height: 1px;
+  background-color: rgb(202, 202, 202);
+  position: absolute;
+  top: 50%;
+  left: 17%;
+}

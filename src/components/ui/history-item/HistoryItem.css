@@ -1,0 +1,45 @@
+.history-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.history-item__wrapper {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.history-item__plus {
+  background-color: rgba(197, 252, 227, 0.504);
+  color: rgb(5, 150, 105);
+  padding: 5px 15px;
+  font-size: 23px;
+  font-weight: 300;
+  border-radius: 16px;
+}
+
+.history-item__name-title {
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.history-item__name-description {
+  font-size: 13px;
+  color: rgb(148, 163, 184);
+}
+
+.history-item__details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.history-item__details-points {
+  color: rgb(5, 150, 105);
+}
+
+.history-item__details-date {
+    color: rgb(203, 213, 225);
+    font-size: 13px;
+}
