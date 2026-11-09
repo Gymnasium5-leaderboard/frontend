@@ -66,28 +66,33 @@ const StudentsAdmin = ({ options, students }: StudentsAdminProps) => {
         <section className="students-admin">
             <form action="#" className="students-admin__form" onSubmit={handleSubmit(submit)}>
                 <div>
-                    <h2 className="students-admin__form-title">Добавить класс</h2>
-                    <p className="students-admin__form-description">Создайте класс и сразу добавьте список учеников.</p>
+                    <h2 className="students-admin__form-title">Добавить учеников</h2>
+                    <p className="students-admin__form-description">Добавьте ученика в класс.</p>
                 </div>
                 <div className="students-admin__form-fields">
                     <CustomSelect options={options} label='Класс' register={register('classId')} id='class-select' type='class' />
                     <CustomInput label='Имя ученика' id='firstname' placeholder='Например Игорь' register={register('firstName')} error={errors.firstName ? errors.firstName.message : null} />
                     <CustomInput label='Фамилия ученика' id='lastName' placeholder='Например Багратионов' register={register('lastName')} error={errors.lastName ? errors.lastName.message : null} />
                 </div>
-                <button className="students-admin__form-submit" type='submit'>Добавить класс</button>
+                <button className="students-admin__form-submit" type='submit'>Добавить Ученика</button>
             </form>
             <div className="students-admin__classes">
                 <div className="students-admin__all">
                     <div className='students-admin__all-wrapper'>
                         <span className="students-admin__all-text">Состав</span>
-                        <span className="students-admin__all-class">{0}</span>
                     </div>
-                    <span className="students-admin__all-number">{students ? students.data.length : 0}</span>
+                    <span className="students-admin__all-number">{students && students.data ? students.data.length : 0}</span>
                 </div>
                 <ul className="students-admin__classes-list">
-                    {students ? (students.data.map(item => {
-                        return <li className="students-admin__classes-item" key={item.id}><StudentItemAdmin firstName={item.firstName} lastName={item.lastName} /></li>
-                    })) : null}
+                    {students?.data?.map(item => (
+                        <li className="students-admin__classes-item" key={item.id}>
+                            <StudentItemAdmin
+                                firstName={item.firstName}
+                                lastName={item.lastName}
+                                className={item.className}
+                            />
+                        </li>
+                    ))}
                 </ul>
             </div>
         </section>

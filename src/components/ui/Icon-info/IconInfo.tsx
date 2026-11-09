@@ -1,8 +1,12 @@
 import "./IconInfo.css";
 
-const IconInfo = () => {
+type IconInfoProps = {
+  mode?: 'admin' | 'hero';
+}
+
+const IconInfo = ({ mode }: IconInfoProps) => {
   return (
-    <article className="icon-info">
+    <article className={`icon-info icon-info--${mode && mode === 'admin' ? mode : ''}`}>
       <div className="icon-info__logo">
         <span className="icon-info__logo-icon">Г5</span>
       </div>

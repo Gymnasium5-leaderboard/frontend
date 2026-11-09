@@ -5,7 +5,10 @@
   align-items: center;
   @media (max-width: 1024px) {
     margin: 0 0 30px;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    overflow: hidden;
+    overflow-x: auto;
+    scrollbar-width: none;
   }
 }
 
@@ -52,6 +55,9 @@
 .category-filter__button-text {
   font-size: 13px;
   color: grey;
+  @media (max-width: 1024px) {
+    text-wrap-mode: nowrap;
+  }
 }
 
 .category-filter__button-icon,

@@ -10,7 +10,7 @@
   z-index: -1;
 
   @media (max-width: 1024px) {
-   margin: 0 0 30px;
+    margin: 0 0 30px;
   }
 }
 
@@ -22,4 +22,14 @@
   position: absolute;
   top: 50%;
   left: 17%;
+
+  @media (max-width: 1024px) {
+    left: 23%;
+    width: 77%;
+  }
+
+  @media (max-width: 768px) {
+    left: 50%;
+    width: 50%;
+  }
 }

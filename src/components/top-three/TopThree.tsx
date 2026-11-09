@@ -2,6 +2,7 @@ import type { LeaderBoardArray } from '../../types/LeaderboardType'
 import Categories from '../ui/categories/Categories';
 import ClassLogo from '../ui/class-logo/ClassLogo';
 import Points from '../ui/points/Points';
+import 'swiper/css';
 import './TopThree.css'
 
 type TopThreeProps = {
@@ -13,9 +14,8 @@ const TopThree = ({ leaderboard }: TopThreeProps) => {
         const gold = leaderboard.data.filter(item => item.rank === 1)
         const silver = leaderboard.data.filter(item => item.rank === 2)
         const bronze = leaderboard.data.filter(item => item.rank === 3)
-
         return (
-            <article className="top-three">
+            <article className="top-three" >
                 <div className="top-three__card top-three__card--silver">
                     <ClassLogo className={silver[0] ? silver[0].className : '0'} grade={silver[0] ? silver[0].rank : 2} />
                     <span className="top-three__text">Серебро</span>
@@ -34,7 +34,7 @@ const TopThree = ({ leaderboard }: TopThreeProps) => {
                     <Points points={bronze[0] ? bronze[0].score : 0} mode={'top-three'} grade={bronze[0] ? bronze[0].rank : 0} />
                     <Categories study={bronze[0] ? bronze[0].categoryScores[0].score : 0} sport={bronze[0] ? bronze[0].categoryScores[1].score : 0} creation={bronze[0] ? bronze[0].categoryScores[2].score : 0} socials={bronze[0] ? bronze[0].categoryScores[3].score : 0} />
                 </div>
-            </article>
+            </article >
         )
     } else {
         return (

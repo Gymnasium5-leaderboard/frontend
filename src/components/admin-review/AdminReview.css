@@ -8,4 +8,18 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
   margin: 0 0 30px;
+
+  @media (max-width: 1440px) {
+    display: flex;
+    overflow: hidden;
+    overflow-x: auto;
+    scrollbar-width: none;
+    width: 500px;
+  }
+}
+
+.card-stat {
+  @media (max-width: 1440px) {
+    width: 500px;
+  }
 }

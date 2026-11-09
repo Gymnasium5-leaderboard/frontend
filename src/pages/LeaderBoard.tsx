@@ -10,8 +10,6 @@ import { queryClient } from "../queryClient";
 import LeaderboardList from "../components/leaderboard-list/LeaderboardList";
 import { useAppSelector } from "../state/hooks";
 import { useEffect } from "react";
-import { refresh } from "../api/post";
-
 const LeaderBoard = () => {
 
   const categoryId = useAppSelector(state => state.category)
@@ -39,10 +37,6 @@ const LeaderBoard = () => {
     queryFn: getCategoryes,
     queryKey: ['get-category'],
   }, queryClient)
-
-  setInterval(() => {
-    refresh()
-  }, 300000)
 
   return (
     <>

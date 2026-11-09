@@ -11,6 +11,17 @@
   display: grid;
   grid-template-columns: repeat(2, 345px);
   gap: 35px;
+
+  @media (max-width: 1440px) {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.points-admin__fields select {
+  @media (max-width: 768px) {
+    width: 270px;
+  }
 }
 
 .points-admin__submit {

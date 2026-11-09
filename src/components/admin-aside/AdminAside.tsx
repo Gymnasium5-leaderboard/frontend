@@ -15,7 +15,7 @@ const AdminAside = () => {
     const pageState = useAppSelector(state => state.adminPageState)
     return (
         <aside className="admin-aside">
-            <IconInfo />
+            <IconInfo mode='admin' />
             <ul className="admin-aside__list">
                 <li className="admin-aside__item">
                     <button className={`admin-aside__button admin-aside__button--${pageState === 'review' ? 'active' : ''}`} onClick={() => dispatch(setPage('review'))}>

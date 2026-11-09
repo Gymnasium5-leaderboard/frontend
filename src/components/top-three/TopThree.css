@@ -7,6 +7,15 @@
     grid-template-columns: repeat(3, 240px);
     margin: 0 0 60px;
   }
+
+  @media (max-width: 768px) {
+    grid-template-columns: repeat(3, 350px);
+    gap: 20px;
+    overflow: hidden;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin: 0 0 20px;
+  }
 }
 
 .top-three__card {
@@ -19,6 +28,10 @@
   border-radius: 16px;
   border: 1px solid;
   transition: 0.3s linear box-shadow;
+
+  @media (max-width: 768px) {
+    flex: 1;
+  }
 }
 
 .top-three__card--silver {
@@ -26,11 +39,18 @@
   border-color: rgb(203, 213, 225);
   box-shadow: rgba(100, 116, 139, 0.14) 0px 6px 24px;
   position: relative;
+
+  @media (max-width: 768px) {
+    box-shadow: none;
+  }
 }
 
 .top-three__card--silver:focus-visible,
 .top-three__card--silver:hover {
   box-shadow: 0px 0px 50px 7px rgba(100, 116, 139, 0.438);
+  @media (max-width: 768px) {
+    box-shadow: none;
+  }
 }
 
 .top-three__card--silver::after {
@@ -39,6 +59,10 @@
   position: absolute;
   top: 103%;
   left: 50%;
+
+  @media (max-width: 768px) {
+    display: none;
+  }
 }
 
 .top-three__card--gold {
@@ -47,6 +71,10 @@
   box-shadow: rgba(217, 119, 6, 0.18) 0px 8px 32px;
   transform: translateY(-20px);
   position: relative;
+  @media (max-width: 768px) {
+    transform: translateY(0);
+    box-shadow: none;
+  }
 }
 
 .top-three__card--gold::after {
@@ -55,11 +83,17 @@
   position: absolute;
   top: 103%;
   left: 50%;
+  @media (max-width: 768px) {
+    display: none;
+  }
 }
 
 .top-three__card--gold:focus-visible,
 .top-three__card--gold:hover {
   box-shadow: 0px 0px 50px 7px rgba(217, 119, 6, 0.442);
+  @media (max-width: 768px) {
+    box-shadow: none;
+  }
 }
 
 .top-three__card--bronze {
@@ -68,6 +102,11 @@
   box-shadow: rgba(180, 83, 9, 0.14) 0px 6px 24px;
   transform: translateY(20px);
   position: relative;
+
+  @media (max-width: 768px) {
+    transform: translateY(0);
+    box-shadow: none;
+  }
 }
 
 .top-three__card--bronze::after {
@@ -76,11 +115,15 @@
   position: absolute;
   top: 103%;
   left: 50%;
+  @media (max-width: 768px) {
+    display: none;
+  }
 }
 
 .top-three__card--bronze:focus-visible,
 .top-three__card--bronze:hover {
   box-shadow: 0px 0px 50px 7px rgba(180, 83, 9, 0.436);
+  box-shadow: none;
 }
 
 .top-three__text {

@@ -4,9 +4,10 @@ import './StudentItemAdmin.css'
 type StudentItemAdminProps = {
     firstName: string;
     lastName: string;
+    className: string;
 }
 
-const StudentItemAdmin = ({ firstName, lastName }: StudentItemAdminProps) => {
+const StudentItemAdmin = ({ firstName, lastName, className }: StudentItemAdminProps) => {
     return (
         <article className="student-item-admin">
             <div className="student-item-admin__left">
@@ -17,8 +18,8 @@ const StudentItemAdmin = ({ firstName, lastName }: StudentItemAdminProps) => {
                 </div>
             </div>
             <div className="student-item-admin__right">
-                <span className="student-item-admin__right-points">{333}</span>
-                <span className="student-item-admin__right-description">баллов</span>
+                <span className="student-item-admin__right-points">{className}</span>
+                <span className="student-item-admin__right-description">класс</span>
             </div>
         </article>
     )

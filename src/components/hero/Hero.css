@@ -25,6 +25,9 @@
   display: flex;
   flex-direction: column;
   gap: 3px;
+  @media (max-width: 768px) {
+    align-items: center;
+  }
 }
 
 .hero__left-title {
@@ -69,6 +72,8 @@
   @media (max-width: 768px) {
     flex-direction: column;
     align-items: start;
+    gap: 0;
+    margin: 0 0 20px;
   }
 }
 
@@ -84,6 +89,9 @@
   @media (max-width: 1024px) {
     flex-direction: column;
   }
+  @media (max-width: 768px) {
+    flex-direction: row;
+  }
 }
 
 .hero__right-wrapper {
@@ -96,7 +104,6 @@
   align-items: center;
   border-radius: 16px;
   @media (max-width: 768px) {
-    padding: 8px 10px;
   }
 }
 

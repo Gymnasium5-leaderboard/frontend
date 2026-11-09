@@ -1,6 +1,6 @@
 import CardStat from '../ui/card-stat/CardStat'
 import SocialyIcon from '../../assets/socialy.svg?react'
-import PointsIcon from '../../assets/points.svg?react'
+import SchoolIcon from '../../assets/school.svg?react'
 import DiagramaIcon from '../../assets/diagrama.svg?react'
 import LatestAccruals from '../latest-accruals/LatestAccruals'
 import './AdminReview.css'
@@ -19,8 +19,8 @@ const AdminReview = ({ classes, students, latestAccruals }: AdminReviewProps) =>
         <section className="admin-review">
             <div className="admin-review__cards">
                 <CardStat title='Всего учеников' number={students ? students.data.length : 0} info={`в ${String(classes ? classes.data.length : 0)} классах`} Icon={<SocialyIcon />} color='blue' />
-                <CardStat title='Баллов начислено' number={48040} info='+824 за эту неделю' Icon={<PointsIcon />} color='violet' />
-                <CardStat title='Активность сегодня' number={18} info='новых начислений' Icon={<DiagramaIcon />} color='orange' />
+                <CardStat title='Всего классов' number={classes ? classes.data.length : 0} info='c 4 по 11 классы' Icon={<SchoolIcon />} color='violet' />
+                <CardStat title='Всего начислений' number={latestAccruals ? latestAccruals?.data.length : 0} info='Количество начислений' Icon={<DiagramaIcon />} color='orange' />
             </div>
             <LatestAccruals data={latestAccruals ? latestAccruals : null} />
         </section>

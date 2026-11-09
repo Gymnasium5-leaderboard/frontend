@@ -39,10 +39,23 @@
   display: flex;
   gap: 16px;
   flex: 1;
+  @media (max-width: 768px) {
+    justify-content: flex-end;
+  }
+}
+
+.raiting__info-class {
+  @media (max-width: 768px) {
+    display: none;
+  }
 }
 
 .raiting__progress {
   flex-grow: 1;
+  @media (max-width: 768px) {
+    display: flex;
+    align-items: center;
+  }
 }
 
 .raiting__list {
@@ -50,6 +63,14 @@
   flex-wrap: wrap;
   gap: 3px 9px;
   align-items: center;
+
+  @media (max-width: 768px) {
+    width: 130px;
+    flex-wrap: nowrap;
+    overflow: hidden;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
 }
 
 .raiting__category {
@@ -63,6 +84,9 @@
 .raiting__category-name {
   color: rgb(100, 116, 139);
   font-weight: 900;
+  @media (max-width: 768px) {
+    text-wrap: nowrap;
+  }
 }
 
 .raiting__category-score {

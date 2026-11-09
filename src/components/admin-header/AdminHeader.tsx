@@ -14,7 +14,7 @@ const AdminHeader = () => {
     return (
         <header className="admin-header">
             <div className="admin-header__left">
-                <h2 className="admin-header__left-title">{pageState === 'review' ? 'Панель управления' : (pageState === 'points' ? 'Начисление баллов' : 'Управление классами')}</h2>
+                <h2 className="admin-header__left-title">{pageState === 'review' ? 'Панель управления' : (pageState === 'points' ? 'Начисление баллов' : (pageState === 'class' ? 'Управление классами' : 'Управление учениками'))}</h2>
                 <span className="admin-header__left-description">Гимназия №5 · Администрирование</span>
             </div>
             <div className="admin-header__right">

@@ -31,7 +31,7 @@ const CustomSelect = ({ options, label, register, id, type, error }: CustomSelec
             const value = event.target.value;
 
             if (type === 'class') {
-                dispatch(setClassId(value));
+                dispatch(setClassId(value != '' ? value : null));
             }
 
 
@@ -43,6 +43,9 @@ const CustomSelect = ({ options, label, register, id, type, error }: CustomSelec
             <article className="custom-select" id={id}>
                 <label className="custom-select__label" htmlFor={id}>{label}</label>
                 <select className='custom-select__field' onChange={(handleChange)} ref={ref} {...restRegister}>
+                    <option value="">
+                        Выберите значение...
+                    </option>
                     {options && options.data.length > 0 && 'displayName' in options.data[0] ? (options.data.map(item => {
                         return <option value={String(item.id)} key={item.id}>{item.displayName}</option>
                     })) :
@@ -68,6 +71,9 @@ const CustomSelect = ({ options, label, register, id, type, error }: CustomSelec
                         dispatch(setClassId(value));
                     }
                 }}>
+                    <option value="">
+                        Выберите значение...
+                    </option>
                     {options && options.data.length > 0 && 'displayName' in options.data[0] ? (options.data.map(item => {
                         return <option value={String(item.id)} key={item.id}>{item.displayName}</option>
                     })) :

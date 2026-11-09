@@ -77,9 +77,9 @@ const ClassAdmin = ({ classes }: ClassAdminProps) => {
                     <span className="class-admin__all-number">16</span>
                 </div>
                 <ul className="class-admin__classes-list">
-                    {classes ? classes.data.map(item => {
+                    {classes?.data?.map(item => {
                         return (<li className="class-admin__classes-item"><ClassItemAdmin letter={item.letter} grade={item.grade} studentsCount={item.studentCount} score={item.score} teacherName={item.classTeacherName} /></li>)
-                    }) : null}
+                    })}
                 </ul>
             </div>
         </section>

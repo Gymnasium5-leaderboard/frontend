@@ -4,6 +4,12 @@
   gap: 15px;
 }
 
+.icon-info--admin {
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
 .icon-info__logo {
   border-radius: 16px;
   background: linear-gradient(135deg, rgb(26, 109, 255), rgb(59, 130, 246));
