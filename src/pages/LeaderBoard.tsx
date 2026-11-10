@@ -5,11 +5,12 @@ import Separation from "../components/ui/separation/Separation";
 import Header from "../components/header/Header";
 import Footer from "../components/footer/Footer";
 import { useQuery } from "@tanstack/react-query";
-import { getAcademicYear, getCategoryes, getClasses, getLeaderboard } from "../api/get";
+import { getAcademicYear, getCategoryes, getClasses, getLeaderboard, getLeaderboardCategory } from "../api/get";
 import { queryClient } from "../queryClient";
 import LeaderboardList from "../components/leaderboard-list/LeaderboardList";
 import { useAppSelector } from "../state/hooks";
 import { useEffect } from "react";
+import Loader from "../components/ui/loader/Loader";
 const LeaderBoard = () => {
 
   const categoryId = useAppSelector(state => state.category)
@@ -28,8 +29,8 @@ const LeaderBoard = () => {
     queryKey: ['get-classes'],
   }, queryClient)
 
-  const queryLeaderboard = useQuery({
-    queryFn: () => getLeaderboard(categoryId),
+  const queryLeaderboardCategory = useQuery({
+    queryFn: () => getLeaderboardCategory(categoryId),
     queryKey: ['get-leaderBoard', categoryId],
   }, queryClient)
 
@@ -38,18 +39,28 @@ const LeaderBoard = () => {
     queryKey: ['get-category'],
   }, queryClient)
 
-  return (
-    <>
-      <Header />
-      <Hero classesLen={queryClass.data ? queryClass.data : null} points={queryLeaderboard.data ? queryLeaderboard.data : null} date={queryYear.data ? queryYear.data : null} />
-      <Separation text={'Тройка лидеров'} />
-      <TopThree leaderboard={queryLeaderboard.data ? queryLeaderboard.data : null} />
-      <CategoryFilter categoryes={queryCategoryes.data ? queryCategoryes.data : null} />
-      <Separation text={'Полный рейтинг'} />
-      <LeaderboardList leaderboard={queryLeaderboard.data ? queryLeaderboard.data : null} />
-      <Footer />
-    </>
-  );
-};
+  const queryLeaderboard= useQuery({
+    queryFn: getLeaderboard,
+    queryKey: ['get-leaderBoard'],
+  }, queryClient)
+
+  if (queryClass.isPending) {
+    return (<Loader />)
+  } else {
+    return (
+      <>
+        <Header />
+        <Hero classesLen={queryClass.data ? queryClass.data : null} points={queryLeaderboard.data ? queryLeaderboard.data : null} date={queryYear.data ? queryYear.data : null} />
+        <Separation text={'Тройка лидеров'} />
+        <TopThree leaderboard={queryLeaderboard.data ? queryLeaderboard.data : null} />
+        <CategoryFilter categoryes={queryCategoryes.data ? queryCategoryes.data : null} />
+        <Separation text={'Полный рейтинг'} />
+        <LeaderboardList leaderboard={queryLeaderboardCategory.data ? queryLeaderboardCategory.data : null} />
+        <Footer />
+      </>
+    )
+  }
+}
+
 
 export default LeaderBoard;

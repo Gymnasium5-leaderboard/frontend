@@ -5,6 +5,10 @@
 }
 
 .icon-info--admin {
+  .icon-info__text-name {
+    display: none;
+  }
+
   @media (max-width: 768px) {
     display: none;
   }
@@ -27,19 +31,4 @@
   left: 50%;
   top: 47%;
   transform: translate(-50%, -50%);
-}
-
-.icon-info__text {
-  display: flex;
-  flex-direction: column;
-}
-
-.icon-info__text-name {
-  color: #000000;
-  font-weight: 700;
-  font-size: 19px;
-}
-
-.icon-info__text-city {
-  color: rgb(148, 163, 184);
 }

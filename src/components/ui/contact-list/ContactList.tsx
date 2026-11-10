@@ -10,7 +10,7 @@ const ContactList = () => {
         <GeoIcon className="contact-list__item-icon" />
         <div className="contact-list__text">
           <span className="contact-list__text-title">
-            ул. Мендзелеева, 14, г.Минск
+            ул. Менделеева, 14, г.Минск
           </span>
           <span className="contact-list__text-description">
             Партизанский район

@@ -1,5 +1,6 @@
 import type { LeaderBoardArray } from '../../types/LeaderboardType';
 import Raiting from '../raiting/Raiting';
+import Loader from '../ui/loader/Loader';
 import './LeaderboardList.css'
 
 type LeaderBoardProps = {
@@ -15,7 +16,7 @@ const LeaderboardList = ({ leaderboard }: LeaderBoardProps) => {
                         <Raiting index={index + 1} displayName={item.className} grade={item.rank} points={item.score} categoryes={item.categoryScores} />
                     </li>
                 )
-            }) : null}
+            }) : <Loader />}
         </ul>
     )
 }

@@ -104,7 +104,10 @@
   }
 
   @media (max-width: 768px) {
-    display: none;
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    border: none;
   }
 }
 
@@ -132,4 +135,8 @@
 .admin-aside__back-description {
   color: rgba(82, 82, 82, 0.9);
   transition: color 0.3s linear;
+
+  @media (max-width: 768px) {
+    display: none;
+  }
 }

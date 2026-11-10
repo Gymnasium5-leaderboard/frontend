@@ -22,11 +22,19 @@
 .history-item__name-title {
   font-size: 16px;
   font-weight: 900;
+
+  @media (max-width: 425px) {
+    font-size: 13px;
+  }
 }
 
 .history-item__name-description {
   font-size: 13px;
   color: rgb(148, 163, 184);
+
+  @media (max-width: 425px) {
+    font-size: 11px;
+  }
 }
 
 .history-item__details {
@@ -40,6 +48,6 @@
 }
 
 .history-item__details-date {
-    color: rgb(203, 213, 225);
-    font-size: 13px;
+  color: rgb(203, 213, 225);
+  font-size: 13px;
 }

@@ -6,6 +6,10 @@
   width: 100%;
   box-shadow: 0px 0px 25px 0px rgba(34, 60, 80, 0.3);
   align-self: center;
+
+  @media (max-width: 425px) {
+    padding: 10px 20px;
+  }
 }
 
 .latest-accruals__top {
@@ -13,6 +17,11 @@
   justify-content: space-between;
   align-items: center;
   margin: 0 0 30px;
+
+  @media (max-width: 930px) {
+    flex-direction: column;
+    gap: 9px;
+  }
 }
 
 .latest-accruals__top-button {
@@ -35,11 +44,19 @@
 .latest-accruals__wrapper-title {
   color: #000000;
   font-family: Arial, Helvetica, sans-serif;
+
+  @media (max-width: 425px) {
+    text-align: center;
+  }
 }
 
 .latest-accruals__wrapper-description {
   color: rgb(148, 163, 184);
   font-size: 15px;
+
+  @media (max-width: 425px) {
+    text-align: center;
+  }
 }
 
 .latest-accruals__list {

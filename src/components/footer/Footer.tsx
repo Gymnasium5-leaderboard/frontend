@@ -7,7 +7,7 @@ const Footer = () => {
   return (
     <footer className="footer">
       <div className="footer__left">
-        <IconInfo />
+        <IconInfo mode='footer' />
         <span className="footer__left-info">
           Система рейтинга классов — инструмент мотивации и признания достижений
           учеников в учёбе, спорте и творчестве.

@@ -4,7 +4,7 @@ import type { LeaderBoardArray } from "../types/LeaderboardType";
 import type { ScoreGet } from "../types/ScoreGet";
 import type { Students } from "../types/Student";
 
-const API_URL = "http://localhost:8080/api/";
+const API_URL = import.meta.env.VITE_API_URL;
 
 export async function getClasses(): Promise<Classes> {
   const response = await fetch(`${API_URL}class`);
@@ -16,7 +16,7 @@ export async function getAcademicYear(): Promise<AcademicYear> {
   return await response.json();
 }
 
-export async function getLeaderboard(
+export async function getLeaderboardCategory(
   categoryId: number,
 ): Promise<LeaderBoardArray> {
   const response = await fetch(
@@ -24,6 +24,13 @@ export async function getLeaderboard(
   );
   return await response.json();
 }
+
+export async function getLeaderboard(): Promise<LeaderBoardArray> {
+  const response = await fetch(
+    `${API_URL}leaderboard/classes`,
+  );
+  return await response.json();
+}  
 
 export async function getStudents(
   classId: string | number,

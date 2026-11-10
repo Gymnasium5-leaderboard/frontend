@@ -19,6 +19,7 @@
 .contact-list__text {
   display: flex;
   flex-direction: column;
+  font-weight: normal;
 }
 
 .contact-list__text-link {
