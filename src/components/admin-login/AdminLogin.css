@@ -9,6 +9,7 @@
   border-radius: 16px;
   box-shadow: 0px 0px 50px 9px rgba(34, 60, 80, 0.3);
   z-index: 9;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .admin-login__wrapper {
@@ -57,6 +58,7 @@
   cursor: auto;
   box-shadow: 0px 0px 50px 0px rgba(255, 255, 255, 0.3);
   transition: box-shadow 0.3s linear;
+  width: 270px;
 }
 
 .admin-login__form-field:focus-visible,
@@ -107,7 +109,8 @@ body:has(.admin-login--active) .overlay {
   border-color: red;
 }
 
-body:has(.admin-login__form-error) .admin-login__form-field--error:focus-visible,
+body:has(.admin-login__form-error)
+  .admin-login__form-field--error:focus-visible,
 .admin-login__form-field--error:hover {
-  box-shadow: 0px 0px 9px 0px rgb(255, 77, 0);;
+  box-shadow: 0px 0px 9px 0px rgb(255, 77, 0);
 }
