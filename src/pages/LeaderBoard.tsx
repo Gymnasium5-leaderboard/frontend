@@ -39,12 +39,12 @@ const LeaderBoard = () => {
     queryKey: ['get-category'],
   }, queryClient)
 
-  const queryLeaderboard= useQuery({
+  const queryLeaderboard = useQuery({
     queryFn: getLeaderboard,
     queryKey: ['get-leaderBoard'],
   }, queryClient)
 
-  if (queryClass.isPending) {
+  if (queryClass.isPending || queryClass.isError) {
     return (<Loader />)
   } else {
     return (

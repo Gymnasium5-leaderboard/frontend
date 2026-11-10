@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import type { LeaderBoardArray } from '../../types/LeaderboardType';
 import Raiting from '../raiting/Raiting';
 import Loader from '../ui/loader/Loader';
@@ -21,4 +22,4 @@ const LeaderboardList = ({ leaderboard }: LeaderBoardProps) => {
     )
 }
 
-export default LeaderboardList
+export default memo(LeaderboardList) 
