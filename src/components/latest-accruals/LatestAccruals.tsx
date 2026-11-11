@@ -2,7 +2,7 @@ import { useDispatch } from 'react-redux';
 import type { ScoreGet } from '../../types/ScoreGet'
 import HistoryItem from '../ui/history-item/HistoryItem'
 import './LatestAccruals.css'
-import { setPage } from '../../state/Slices/adminPageSlice';
+import { setModal } from '../../state/Slices/changePasswordSlice';
 
 type LatestAccrualsProps = {
     data: ScoreGet | null;
@@ -18,8 +18,8 @@ const LatestAccruals = ({ data }: LatestAccrualsProps) => {
                     <p className="latest-accruals__wrapper-description">Недавняя активность учеников</p>
                 </div>
                 <button className="latest-accruals__top-button" onClick={() => {
-                    dispatch(setPage('points'))
-                }}>Начислить</button>
+                    dispatch(setModal(true))
+                }}>Сменить пароль</button>
             </div>
             <ul className="latest-accruals__list">
                 {data ? data.data.map(item => {

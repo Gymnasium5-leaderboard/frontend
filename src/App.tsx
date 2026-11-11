@@ -7,6 +7,7 @@ import AdminPanel from "./pages/AdminPanel";
 import ErrorModal from "./components/ui/error-modal/ErrorModal";
 import { useAppSelector } from "./state/hooks";
 import SuccessNotification from "./components/ui/success-notification/SuccessNotification";
+import ChangePassword from "./components/ui/change-password/ChangePassword";
 
 const router = createBrowserRouter([
   {
@@ -35,6 +36,8 @@ const App = () => {
 
   const successMessage = useAppSelector(state => state.success)
 
+  const passwordModalState = useAppSelector(state => state.passwordModal)
+
   return (
     <>
       <div className="overlay" onClick={() => {
@@ -42,6 +45,7 @@ const App = () => {
       }}>
       </div>
       <ErrorModal message={errorMessage} />
+      <ChangePassword state={passwordModalState} />
       <SuccessNotification message={successMessage} />
       <RouterProvider router={router} />
     </>

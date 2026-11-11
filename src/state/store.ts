@@ -6,6 +6,7 @@ import classIdSlice from "./Slices/ClassIdSlice";
 import ErrorNotificationSlice from "./Slices/ErrorNotificationSlice";
 import SuccessNotificationSlice from "./Slices/SuccessNotificationSlice";
 import categoryFilterSlice from "./Slices/categoryFilterSlice";
+import changePasswordSlice from "./Slices/changePasswordSlice";
 
 export const store = configureStore({
   reducer: {
@@ -16,6 +17,7 @@ export const store = configureStore({
     error: ErrorNotificationSlice,
     success: SuccessNotificationSlice,
     category: categoryFilterSlice,
+    passwordModal: changePasswordSlice,
   },
 });
 

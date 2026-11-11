@@ -12,6 +12,10 @@ const SuccessNotification = ({ message }: SuccessNotificationProps) => {
 
     const dispatch = useDispatch()
 
+    setTimeout(() => {
+        dispatch(setSuccess(''))
+    }, 3000)
+
     if (message) {
         return (
             <article className="success-notification">
