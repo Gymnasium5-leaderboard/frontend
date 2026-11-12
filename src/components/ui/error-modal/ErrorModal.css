@@ -4,7 +4,7 @@
   background-color: rgba(255, 0, 0, 0.2);
   display: inline-flex;
   align-items: center;
-  position: absolute;
+  position: fixed;
   bottom: 7px;
   right: 0;
   gap: 9px;
