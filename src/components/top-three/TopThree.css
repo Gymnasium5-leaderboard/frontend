@@ -1,8 +1,10 @@
 .top-three {
   display: grid;
-  grid-template-columns: repeat(3, 320px);
+  grid-template-columns: repeat(3, 420px);
   justify-content: space-between;
   margin: 0 0 80px;
+  
+  
   @media (max-width: 1024px) {
     grid-template-columns: repeat(3, 240px);
     margin: 0 0 60px;
@@ -53,7 +55,7 @@
 }
 
 .top-three__card--silver::after {
-  content: "#2";
+  content: "№2";
   color: rgb(100, 116, 139);
   position: absolute;
   top: 103%;
@@ -77,7 +79,7 @@
 }
 
 .top-three__card--gold::after {
-  content: "#1";
+  content: "№1";
   color: rgb(217, 119, 6);
   position: absolute;
   top: 103%;
@@ -109,7 +111,7 @@
 }
 
 .top-three__card--bronze::after {
-  content: "#3";
+  content: "№3";
   color: rgb(180, 83, 9);
   position: absolute;
   top: 103%;

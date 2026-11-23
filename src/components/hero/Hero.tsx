@@ -35,7 +35,7 @@ const Hero = ({ classesLen, points, date }: HeroProps) => {
                 <h1 className="hero__left-title">Рейтинг классов</h1>
                 <div className="hero__info">
                     <span className="hero__info-name">
-                        Гимназия №5, г. Минск
+                        Гимназия №5 г. Минска имени героев встречи на Эльбе
                     </span>
                     <span className="hero__info-dot">
                         ·

@@ -8,4 +8,12 @@
   border-radius: 16px;
   margin: 0 0 30px;
   font-family: Arial, Helvetica, sans-serif;
+  flex-direction: row;
 }
+
+.header__right {
+  display: flex;
+  flex-direction: row;
+  gap: 18px;
+}
+

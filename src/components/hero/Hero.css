@@ -26,6 +26,7 @@
   display: flex;
   flex-direction: column;
   gap: 3px;
+  
   @media (max-width: 768px) {
     align-items: center;
   }
@@ -47,7 +48,8 @@
   align-items: center;
   /* Центрирует зеленую полоску и текст по вертикали */
   width: max-content;
-  gap: 9px;
+  gap: 12px;
+  margin: 10px;
   color: #ffffff;
   font-weight: 600;
   background: rgba(255, 255, 255, 0.15);
@@ -60,11 +62,13 @@
 }
 
 .hero__info {
+  position: relative;
   display: flex;
   gap: 9px;
   align-items: center;
   color: #ffffffa4;
   font-weight: 500;
+  
 
   @media (max-width: 1024px) {
     font-size: 15px;
@@ -79,9 +83,26 @@
 }
 
 .hero__info-dot {
+  margin-top: 13px;
+  margin-left: 40px;
   @media (max-width: 768px) {
     display: none;
+    margin-top: auto;
+    margin-left: auto;
+    
   }
+}
+.hero__info-update {
+  display: flex;
+  align-items: center;
+  margin-top: 13px;
+  font-weight: 900;
+
+  
+}
+
+.hero_info-name {
+  text-align: left;
 }
 
 .hero__right {

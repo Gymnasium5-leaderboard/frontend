@@ -77,7 +77,8 @@ a {
 }
 
 .container {
-  max-width: 1024px;
+  max-width: 1536px; /*1024px*/
+  
   width: 100%;
   display: block;
   margin: 0 auto;
