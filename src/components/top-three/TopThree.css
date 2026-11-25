@@ -1,12 +1,11 @@
 .top-three {
   display: grid;
-  grid-template-columns: repeat(3, 420px);
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
   justify-content: space-between;
   margin: 0 0 80px;
-  
-  
+
   @media (max-width: 1024px) {
-    grid-template-columns: repeat(3, 240px);
     margin: 0 0 60px;
   }
 
@@ -123,8 +122,7 @@
 
 .top-three__card--bronze:focus-visible,
 .top-three__card--bronze:hover {
-   box-shadow: rgba(218, 97, 6, 0.3) 0px 30px 24px;
-  box-shadow: none;
+  box-shadow: 0px 0px 50px 7px rgba(218, 97, 6, 0.3);
 }
 
 .top-three__text {

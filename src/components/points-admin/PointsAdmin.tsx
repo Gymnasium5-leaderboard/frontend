@@ -66,7 +66,7 @@ const Points = ({ options, students, categoryes }: PointsProps) => {
     return (
         <form className="points-admin" onSubmit={handleSubmit(submit)}>
             <div className="points-admin__fields">
-                <CustomSelect options={options} label='Класс' id='class' type='class' />
+                <CustomSelect options={options ? options : null} label='Класс' id='class' type='class' />
                 <CustomSelect options={students ? students : null} label='Ученик' id='student' register={register('studentId')} type='student' error={errors.studentId?.message} />
                 <CustomSelect options={categoryes ? categoryes : null} label='Категория' id='category' register={register('categoryId')} type='category' error={errors.categoryId?.message} />
                 <CustomNumber id='points' label='Количество баллов' register={register('delta')} error={errors.delta?.message as string} />

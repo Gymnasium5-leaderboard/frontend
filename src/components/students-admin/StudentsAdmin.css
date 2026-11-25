@@ -29,10 +29,8 @@
 }
 
 .students-admin__form-title {
-  line-height: 1px;
   font-weight: 700px;
   font-family: Arial, Helvetica, sans-serif;
-  margin: 0 0 15px;
 }
 
 .students-admin__form-submit {

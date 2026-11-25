@@ -77,18 +77,18 @@ a {
 }
 
 .container {
-  max-width: 1536px; /*1024px*/
-  
+  max-width: 1300px;
   width: 100%;
   display: block;
   margin: 0 auto;
-  padding: 60px 0;
+  padding: 60px 10px;
   display: flex;
   flex-direction: column;
   height: 100vh;
 
   @media (max-width: 1024px) {
     max-width: 750px;
+    padding: 60px 0;
   }
 
   @media (max-width: 768px) {
