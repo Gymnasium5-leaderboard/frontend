@@ -21,8 +21,6 @@ export const store = configureStore({
   },
 });
 
-// 1. Извлекаем тип всего состояния хранилища
 export type RootState = ReturnType<typeof store.getState>;
 
-// 2. Извлекаем тип метода dispatch (понадобится для асинхронных экшенов)
 export type AppDispatch = typeof store.dispatch;
