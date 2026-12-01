@@ -10,7 +10,7 @@ type HeroProps = {
 }
 
 const Hero = ({ classesLen, points, date }: HeroProps) => {
-    const update = '1 сентября'
+    const update = new Date().toLocaleDateString('ru-RU')
 
     let scoreState = 0;
 

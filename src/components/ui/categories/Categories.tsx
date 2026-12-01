@@ -5,9 +5,10 @@ type CategoriesType = {
     sport: number;
     creation: number;
     socials: number;
+    patriotic: number;
 }
 
-const Categories = ({ study, sport, creation, socials }: CategoriesType) => {
+const Categories = ({ study, sport, creation, socials, patriotic }: CategoriesType) => {
     return (
         <ul className="categories">
             <li className="categories__item">
@@ -21,6 +22,9 @@ const Categories = ({ study, sport, creation, socials }: CategoriesType) => {
             </li>
             <li className="categories__item">
                 <span className="categories__item-text">Общество: {socials}</span>
+            </li>
+            <li className="categories__item">
+                <span className="categories__item-text">патриотическая деятельность: {patriotic}</span>
             </li>
         </ul>
     )

@@ -16,7 +16,7 @@
 .social-list__item:focus-visible,
 .social-list__item:hover {
   color: #ffffff;
-  background-color: rgb(26, 109, 255);
+  background-color: rgb(82, 146, 255);
 }
 
 .social-list__link-logo {

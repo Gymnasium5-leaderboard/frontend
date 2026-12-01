@@ -74,7 +74,7 @@ const ClassAdmin = ({ classes }: ClassAdminProps) => {
             <div className="class-admin__classes">
                 <div className="class-admin__all">
                     <span className="class-admin__all-text">Все классы</span>
-                    <span className="class-admin__all-number">16</span>
+                    <span className="class-admin__all-number">{classes?.data.length}</span>
                 </div>
                 <ul className="class-admin__classes-list">
                     {classes?.data?.map(item => {
