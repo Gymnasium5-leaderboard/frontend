@@ -4,7 +4,7 @@ import type { LeaderBoardArray } from "../types/LeaderboardType";
 import type { ScoreGet } from "../types/ScoreGet";
 import type { Students } from "../types/Student";
 
-const API_URL = import.meta.env.VITE_API_URL;
+const API_URL = https://backend-oksc.onrender.com/api/;
 
 export async function getClasses(): Promise<Classes> {
   const response = await fetch(`${API_URL}class`);
