@@ -1,7 +1,7 @@
 import type { LoginResponseData } from "../types/Login";
 import type { ChangePassword } from "../types/owner";
 
-const API_URL = import.meta.env.VITE_API_URL;
+const API_URL = https://backend-oksc.onrender.com/api/;
 
 export async function changePassword(
   data: ChangePassword,
