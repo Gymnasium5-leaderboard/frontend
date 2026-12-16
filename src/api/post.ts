@@ -3,7 +3,7 @@ import type { LoginData, LoginResponseData } from "../types/Login";
 import type { Points } from "../types/Point";
 import type { Student } from "../types/Student";
 
-const API_URL = import.meta.env.VITE_API_URL;
+const API_URL = https://backend-oksc.onrender.com/api/;
 
 export async function login(
   data: LoginData,
