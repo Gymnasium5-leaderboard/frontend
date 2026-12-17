@@ -71,8 +71,8 @@ const StudentsAdmin = ({ options, students }: StudentsAdminProps) => {
                 </div>
                 <div className="students-admin__form-fields">
                     <CustomSelect options={options} label='Класс' register={register('classId')} id='class-select' type='class' />
-                    <CustomInput label='Имя ученика' id='firstname' placeholder='Например Игорь' register={register('firstName')} error={errors.firstName ? errors.firstName.message : null} />
-                    <CustomInput label='Фамилия ученика' id='lastName' placeholder='Например Багратионов' register={register('lastName')} error={errors.lastName ? errors.lastName.message : null} />
+                    <CustomInput label='Имя ученика' id='firstname' placeholder='Например Игорь' disabled={options?.data[classId].displayName ? false : true} register={register('firstName')} error={errors.firstName ? errors.firstName.message : null} />
+                    <CustomInput label='Фамилия ученика' id='lastName' placeholder='Например Багратионов' disabled={options?.data[classId].displayName === '' ? true : false} register={register('lastName')} error={errors.lastName ? errors.lastName.message : null} />
                 </div>
                 <button className="students-admin__form-submit" type='submit'>Добавить Ученика</button>
             </form>
